@@ -1,4 +1,5 @@
-Nom : Chaymae Abouayad
-Filière : IDSd
+Nom : chaymae abouayad
+Filière : IDSD
 Langage préféré : Python
+Loisir : lecture
 Loisir : lecture
