@@ -1,2 +1,4 @@
-Nom : Salma El akhssassi\nFilière : IDSD\nLangage préféré : PHP\n
+Nom : Salma El akhssassi
+Filiere : IDSD
+language préfére : php
 Loisir : lecture
