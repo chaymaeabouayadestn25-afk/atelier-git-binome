@@ -1,3 +1,1 @@
-Nom : SalmaAks-19
-Filière : IDSD
-Langage préféré : PHP
+Nom : Salma El akhssassi\nFilière : IDSD\nLangage préféré : PHP\n
